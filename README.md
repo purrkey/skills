@@ -53,7 +53,7 @@ The recipes run tools through Purrkey, so the agent needs one of:
 - **The Purrkey MCP server**: install the [Purrkey plugin](https://github.com/purrkey/plugins) for Claude Code or Cursor, or add `https://api.purrkey.app/mcp` with an `Authorization: Bearer <key>` header to any MCP client.
 - **The Purrkey CLI**: see [purrkey-ai/cli](https://github.com/purrkey-ai/cli).
 
-Create a key at [purrkey.app/keys](https://purrkey.app/keys?utm_source=github&utm_medium=readme&utm_campaign=geo_launch) and make it available as `PURRKEY_API_KEY`. New accounts get $1 in free credit and there is no subscription. Install the base `purrkey` skill too: it holds the rules every recipe relies on (inspect before running, spending caps, never paying twice for one task).
+Create a key at [purrkey.app/start](https://purrkey.app/start?client=skill&utm_source=github&utm_medium=readme&utm_campaign=geo_launch) and make it available as `PURRKEY_API_KEY`. New accounts get $1 in free credit and there is no subscription. Install the base `purrkey` skill too: it holds the rules every recipe relies on (inspect before running, spending caps, never paying twice for one task).
 
 ## Costs
 
